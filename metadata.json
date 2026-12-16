@@ -1,0 +1,6 @@
+{
+  "name": "Centro de Correos Garena",
+  "description": "Consola de redacción de correos electrónicos y gestión de recompensas con panel de control oculto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
